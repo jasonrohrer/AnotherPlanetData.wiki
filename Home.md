@@ -10,7 +10,7 @@ WIP: Please help document the current state of the game.
 
 ## Content Leader
 - election
-    - see [Elections]``
+    - see [[Elections]]
 - responsibilities
 - powers
 - tools
