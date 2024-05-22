@@ -17,10 +17,11 @@ WIP: Please help document the current state of the game.
 
 
 # Developers
+- [Author credit announcement](http://onehouronelife.com/forums/viewtopic.php?id=10946).
 - setup
 - tools
-	- the editor
-	- transition exporter
+    - the editor
+    - transition exporter
 - style guides
 	- art style
 	- color palette
