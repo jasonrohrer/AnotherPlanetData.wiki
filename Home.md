@@ -1,6 +1,6 @@
 WIP: Please help document the current state of the game.
 
-## Introduction to the Game
+# Introduction to the Game
 - successor to ohol
 	-  [Another Hour Another Planet](https://store.steampowered.com/app/2787060/Another_Hour_Another_Planet/) is the community-built spiritual successor to [One Hour One Life](http://onehouronelife.com).
 - currently in beta
@@ -8,7 +8,7 @@ WIP: Please help document the current state of the game.
 	- [End Game Update](http://onehouronelife.com/forums/viewtopic.php?id=10980)
 
 
-## Content Leader
+# Content Leader
 - election
     - see [[Elections]]
 - responsibilities
@@ -16,7 +16,7 @@ WIP: Please help document the current state of the game.
 - tools
 
 
-## Developers
+# Developers
 - setup
 - tools
 	- the editor
@@ -28,12 +28,12 @@ WIP: Please help document the current state of the game.
 	- explicitly allowed
 	- explicitly disallowed
 
-## Elections
+# Elections
 - voting
 - polling
 - campaigning
 
-## External Resources
+# External Resources
 - discord
 - OHOL wiki
 - OHOL forum
