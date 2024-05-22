@@ -28,11 +28,6 @@ WIP: Please help document the current state of the game.
 	- explicitly allowed
 	- explicitly disallowed
 
-# Elections
-- voting
-- polling
-- campaigning
-
 # External Resources
 - discord
 - OHOL wiki
