@@ -20,7 +20,7 @@ WIP: Please help document the current state of the game.
 - [Author credit announcement](http://onehouronelife.com/forums/viewtopic.php?id=10946).
 - setup
 - tools
-    - the editor
+    - the [[Editor]]
     - transition exporter
 - style guides
 	- art style
