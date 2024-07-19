@@ -1,0 +1,11 @@
+- [Author credit announcement](http://onehouronelife.com/forums/viewtopic.php?id=10946).
+- setup
+- tools
+    - the [[Editor]]
+    - transition exporter
+- style guides
+	- art style
+	- color palette
+- game aspects up for editing
+	- explicitly allowed
+	- explicitly disallowed
