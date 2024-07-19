@@ -1,4 +1,4 @@
-# Welcome
+## Welcome
 
 This wiki is for AHAP content creation and governance info.
 
