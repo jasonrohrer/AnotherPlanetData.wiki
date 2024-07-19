@@ -1,6 +1,6 @@
 # Welcome
 
-This wiki is for governance and content creation info.
+This wiki is for AHAP content creation and governance info.
 
 [[New to the Game?]]
 
