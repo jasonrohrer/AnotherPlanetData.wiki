@@ -1,3 +1,6 @@
+Content creators make new objects for the game.
+---
+
 - [Author credit announcement](http://onehouronelife.com/forums/viewtopic.php?id=10946).
 - setup
 - tools
