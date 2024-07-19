@@ -1,6 +1,8 @@
-WIP: Please help document the current state of the game.
+# Welcome
 
-# Introduction to the Game
+This wiki is for governance and content creation info.
+
+# [[New to the Game]]?
 - successor to ohol
 	-  [Another Hour Another Planet](https://store.steampowered.com/app/2787060/Another_Hour_Another_Planet/) is the community-built spiritual successor to [One Hour One Life](http://onehouronelife.com).
 - currently in beta
