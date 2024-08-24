@@ -1,5 +1,6 @@
-There are communities where you can join the discussions about what content the game needs and how else to contribute.
+The community mainly communicates in Discord (link needed).
 
-- [discord](https://discord.gg/CqSwaX7M)
-- OHOL wiki
-- OHOL forum
+Because APAH is closely related to OHOL, some conversations happen in that Discord (another-planet channel). And less in the [Reddit](https://www.reddit.com/r/onehouronelife).
+
+
+For what it’s worth, old OHOL conversations happened in the [forum](https://onehouronelife.com/forums).
