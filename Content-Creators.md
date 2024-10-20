@@ -8,7 +8,7 @@ Content creators make new objects for the game.
     - the [[Editor]]
     - transition exporter
 - style guides
-	- art style
+	- [[art style]]
 	- color palette
 - game aspects up for editing
 	- explicitly allowed
