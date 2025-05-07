@@ -3,6 +3,7 @@ Content leader is responsible for curating the content of the game; The objects 
 ---
 
 - [[Elections]]
+- [[First Day on the Job]]
 - responsibilities
 - powers
 - tools
