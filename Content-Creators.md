@@ -3,6 +3,8 @@ Content creators make new objects for the game.
 ---
 
 - [Author credit announcement](http://onehouronelife.com/forums/viewtopic.php?id=10946).
+- [no copyright](https://github.com/jasonrohrer/OneLife/blob/master/no_copyright.txt)
+    - Presumably, your work will be released into the public domain, just like the original game.
 - setup
 - tools
     - the [[Editor]]
