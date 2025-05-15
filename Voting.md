@@ -1,4 +1,10 @@
-# How is voting conducted?
+# Who can vote?
+
+You must have early access to AHAP through riding a rocket in OHOL.
+
+You must also install an AHAP client from which to input your vote and log in to play.
+
+# How do I vote?
 Voting is always open, and anyone can update their vote at any time in the game client.
 
 1. Launch the game.
