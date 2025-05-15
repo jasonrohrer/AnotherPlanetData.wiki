@@ -4,7 +4,7 @@ This wiki is for AHAP content creation and governance info.
 
 [[New to the Game?]]
 
-## Contributing
+# Contributing
 - [[Content Leader]]
 - [[Content Creators]]
 - [[Voting]]
