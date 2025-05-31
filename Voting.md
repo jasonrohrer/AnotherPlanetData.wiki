@@ -9,7 +9,7 @@ Voting is always open, and anyone can update their vote at any time in the game 
 
 1. Launch the game.
 2. Click the "PLANET" button.
-3. Enter YOUR GITHUB ACCOUNT NAME (or a fake one if you don't plan on be voted for)
+3. Enter YOUR GITHUB ACCOUNT NAME (or a fake one, but can't be blank)
 4. Enter a valid name in the "LEADER GITHUB (YOUR VOTE)" field.
 5. Click POST.
     - you should see "posting succeeded"
