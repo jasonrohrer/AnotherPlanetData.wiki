@@ -9,16 +9,18 @@ Voting is always open, and anyone can update their vote at any time in the game 
 
 1. Launch the game.
 2. Click the "PLANET" button.
-3. Enter a valid name in the "LEADER GITHUB (YOUR VOTE)" field.
-4. Click POST.
+3. Enter YOUR GITHUB ACCOUNT NAME (or a fake one if you don't plan on be voted for)
+4. Enter a valid name in the "LEADER GITHUB (YOUR VOTE)" field.
+5. Click POST.
     - you should see "posting succeeded"
     - You are not done yet!
-5. Start a life.
+6. Start a life.
     - This is the point your vote is cast.
+    - You don't have to continue the game. Your vote is already counted.
 
 ### Take note
-- Votes expire in 30 days, repeat **step 5** to vote again.
-- You do not need to wait 30 days to change your vote to someone else, just start the process again.
+- Votes expire in 30 days. Since your vote is already filled out all you have to do is start another life to vote again.
+- You do not need to wait 30 days to change your vote to someone else, just put in the new name and start a life.
 - Valid candidates [here](https://onehouronelife.com/ahapGate/server.php?action=show_vote_stats).
 
 Before voting, it might give you piece of mind to open the [vote stats](https://onehouronelife.com/ahapGate/server.php?action=show_vote_stats), go vote, then refresh the stats and see if the number went up. Just remember coincidence can happen. Maybe you voted and someone else's expired at the same time. It could happen.
