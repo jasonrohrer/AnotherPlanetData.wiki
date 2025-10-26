@@ -12,8 +12,8 @@ Here's a general outline of how to add official content to AHAP.
 - start up a test map server
 - play test your new world
 - git
-  - local git settings (understand your privacy)
-  - Git commands
+  - git config (understand your privacy)
+  - git commands
 - release a new AHAP version
   - a little copy/paste with the Update Gate site and your local client to authorize a version update
   - Jason's script does some magic and releases a new version
