@@ -12,6 +12,7 @@ Here's a general outline of how to add official content to AHAP.
 - start up a test map server
 - play test your new world
 - git
+  - on Windows, install [Git For Windows](https://gitforwindows.org/)
   - git config (understand your privacy)
     - https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup
   - git commands
