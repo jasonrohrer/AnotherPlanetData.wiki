@@ -1,5 +1,16 @@
 So, you've been elected content leader. Now what?
 
-You should get an email from Github inviting you to collaborate on this repository. Follow the prompts to accept this invitation.
+---
 
-...
+Here's a general outline of how to add official content to AHAP.
+- GitHub access
+  - You should get an email from Github inviting you to collaborate on this repository. Follow the prompts to accept this invitation.
+- download an .oxz and place in import folder
+- in the Editor
+  - add transitions for the new objects
+  - create a Scene (map) for play testing, save and export it
+- start up a test map server
+- play test your new world
+- git
+  - local git settings (understand your privacy)
+  - Git commands
