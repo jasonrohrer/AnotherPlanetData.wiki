@@ -14,3 +14,7 @@ Here's a general outline of how to add official content to AHAP.
 - git
   - local git settings (understand your privacy)
   - Git commands
+- release a new AHAP version
+  - a little copy/paste with the Update Gate site and your local client to authorize a version update
+  - Jason's script does some magic and releases a new version
+  - don't forget to pull Jason's automated commit, to complete the cycle
