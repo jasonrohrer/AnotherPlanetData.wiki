@@ -13,6 +13,7 @@ Here's a general outline of how to add official content to AHAP.
 - play test your new world
 - git
   - git config (understand your privacy)
+    - https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup
   - git commands
 - release a new AHAP version
   - a little copy/paste with the Update Gate site and your local client to authorize a version update
