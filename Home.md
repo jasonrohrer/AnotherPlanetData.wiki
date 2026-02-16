@@ -6,7 +6,7 @@ This wiki is for AHAP content creation and governance info.
 
 # Playing
 -HowTo
-    - [[Initial basket of tools]]
+  - [[Initial basket of tools]]
 
 # Contributing
 - [[Content Leader]]
