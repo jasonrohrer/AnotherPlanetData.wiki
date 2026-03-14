@@ -17,3 +17,5 @@ Content creators make new objects for the game.
 - game aspects up for editing
 	- explicitly allowed
 	- explicitly disallowed
+- HowTo
+    - 
